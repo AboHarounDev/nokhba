@@ -15,7 +15,7 @@ jobs:
         run: |
           curl -sL -o site.zip https://github.com/AboHarounDev/nokhba/releases/download/site/nokhba-demo.zip
           unzip -o site.zip -d .
-          rm site.zip
+          rm -f site.zip min.html
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
